@@ -14,16 +14,16 @@ They may or may not work for you, but they worked for me.
 
 
 ### Modules ###
-[Simple_Cypher](Simple Cyper)
+[Simple_Cypher](Simple-Cypher)
 
-Simple_Atbash
+[Simple_Atbash](Simple-Atbash)
 
-Simple_Caesar
+[Simple_Caesar](Simple-Caesar)
 
-Simple_Encoding
+[Simple_Encoding](Simple-Encoding)
 
-Simple_Morse
+[Simple_Morse](Simple-Morse)
 
-Simple_RailFence
+[Simple_RailFence](Simple-RailFence)
 
-Simple_Vignere
+[Simple_Vignere](Simple-Vignere)
