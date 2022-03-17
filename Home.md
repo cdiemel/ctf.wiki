@@ -14,7 +14,7 @@ They may or may not work for you, but they worked for me.
 
 
 ### Modules ###
-Simple_Cypher
+[Simple_Cypher](Simple Cyper)
 
 Simple_Atbash
 
